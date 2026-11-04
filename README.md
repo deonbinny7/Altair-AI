@@ -1,6 +1,6 @@
 # 🌌 Altair AI
 
-### *Enterprise-Grade, High-Performance AI Gateway Orchestrated via LangGraph*
+### *An LLM gateway orchestrated with LangGraph*
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python Version](https://img.shields.io/badge/python-3.11%20%7C%203.12-blue.svg)](https://www.python.org/)
@@ -13,21 +13,20 @@
 [![Redis](https://img.shields.io/badge/Redis-Cache-red.svg?style=flat&logo=redis)](https://redis.io/)
 [![LangChain](https://img.shields.io/badge/LangChain-Integration-green.svg)](https://www.langchain.com/)
 [![LangGraph](https://img.shields.io/badge/LangGraph-Orchestration-orange.svg)](https://langchain-ai.github.io/langgraph/)
-[![Build Status](https://img.shields.io/badge/build-passing-brightgreen.svg)]()
-[![GitHub Stars](https://img.shields.io/github/stars/deonbinny7/AltairAI?style=social)](https://github.com/deonbinny7/AltairAI/stargazers)
-[![GitHub Issues](https://img.shields.io/github/issues/deonbinny7/AltairAI.svg)](https://github.com/deonbinny7/AltairAI/issues)
-[![GitHub PRs](https://img.shields.io/github/issues-pr/deonbinny7/AltairAI.svg)](https://github.com/deonbinny7/AltairAI/pulls)
+[![GitHub Stars](https://img.shields.io/github/stars/deonbinny7/Altair-AI?style=social)](https://github.com/deonbinny7/Altair-AI/stargazers)
+[![GitHub Issues](https://img.shields.io/github/issues/deonbinny7/Altair-AI.svg)](https://github.com/deonbinny7/Altair-AI/issues)
+[![GitHub PRs](https://img.shields.io/github/issues-pr/deonbinny7/Altair-AI.svg)](https://github.com/deonbinny7/Altair-AI/pulls)
 
 ---
 
-Altair AI is an advanced, production-ready AI Gateway designed to route, monitor, secure, and persist large language model (LLM) workflows. Orchestrated via **LangGraph**, it enables enterprises to implement reliable multi-model routing, prompt versioning, dynamic memory, semantic caching, and strict input/output guardrails with zero latency impact.
+Altair AI is an AI gateway designed to route, monitor, secure, and persist large language model (LLM) workflows. Orchestrated via **LangGraph**, it enables enterprises to implement reliable multi-model routing, prompt versioning, dynamic memory, semantic caching, and strict input/output guardrails with zero latency impact.
 
 ## 🚀 Key Features
 
 - 🔀 **Dynamic Provider Routing**: Automatic failover, load balancing, and explicit routing across OpenAI, Anthropic, Gemini, Groq, and Cerebras.
 - 🛡️ **Strict Guardrails**: Input validation, prompt injection protection, PII masking, and JSON schema validation for LLM outputs.
 - 🧠 **Dynamic Contextual Memory**: Contextual conversation retrieval using sliding-window Redis memory and PostgreSQL long-term persistence.
-- 📝 **Enterprise Prompt Management**: Dynamic template compilation, prompt cache TTLs, and automatic key overrides.
+- 📝 **Prompt Management**: Dynamic template compilation, prompt cache TTLs, and automatic key overrides.
 - 📊 **Real-time Observability**: Structured logs via `structlog`, Prometheus metrics, OpenTelemetry traces, and detailed Celery task execution logging.
 - ⚡ **Streaming SSE Support**: Seamless Server-Sent Events (SSE) streaming with active token tracking and token cost estimation.
 - 🧪 **A/B Testing & Experiments**: Router latency monitoring, cost auditing, and concurrent model comparison.
@@ -134,8 +133,8 @@ graph TD
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/deonbinny7/AltairAI.git
-   cd AltairAI
+   git clone https://github.com/deonbinny7/Altair-AI.git
+   cd Altair-AI
    ```
 
 2. Setup your environment variables:
